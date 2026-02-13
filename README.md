@@ -1,5 +1,17 @@
 # E-LEARNING-PLATFORM-UI
 
+*COMPANY*: CODTECH IT SOLUTIONS
+
+*NAME*: GOPIKA S
+
+*INTERN ID*: CTIS2386
+
+*DOMAIN*: FRONT END DEVELOPMENT
+
+*DURATION*: 4 WEEEKS
+
+*MENTOR*: NEELA SANTOSH
+
 E-Learning Platform – Project Description
 
 The E-Learning Platform is a modern, responsive web application designed to provide users with an interactive and structured online learning experience. The platform allows learners to browse available courses, access course content, watch instructional videos, track their progress, and manage their personal profile. The main objective of this project is to create a user-friendly interface that enhances digital learning through clean design, smooth navigation, and essential educational features.
