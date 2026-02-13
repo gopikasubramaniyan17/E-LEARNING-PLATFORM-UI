@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LearnSphere | Course</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2 class="logo">LearnSphere</h2>
+<nav>
+<a href="index.html">Courses</a>
+<a href="progress.html">Progress</a>
+<a href="profile.html">Profile</a>
+</nav>
+</header>
+
+<section class="course-page">
+<h1 id="title"></h1>
+<p id="desc"></p>
+
+<div class="video-box">
+<iframe id="video" allowfullscreen></iframe>
+</div>
+
+<button onclick="completeCourse()">Mark as Completed</button>
+</section>
+
+<script>
+const params = new URLSearchParams(window.location.search)
+const course = params.get("course")
+
+const data = {
+web:{
+title:"Web Development",
+desc:"Complete guide to frontend and backend web technologies.",
+video:"https://www.youtube.com/embed/Zftx68K-1D4"
+},
+python:{
+title:"Python Programming",
+desc:"Master Python programming for real-world applications.",
+video:"https://www.youtube.com/embed/_uQrJ0TkZlc"
+},
+ai:{
+title:"Artificial Intelligence",
+desc:"Introduction to AI and Machine Learning fundamentals.",
+video:"https://www.youtube.com/embed/2ePf9rue1Ao"
+}
+}
+
+if(data[course]){
+document.getElementById("title").innerText=data[course].title
+document.getElementById("desc").innerText=data[course].desc
+document.getElementById("video").src=data[course].video
+}
+
+function completeCourse(){
+localStorage.setItem(course,"completed")
+alert("Course Completed Successfully")
+}
+</script>
+
+</body>
+</html>

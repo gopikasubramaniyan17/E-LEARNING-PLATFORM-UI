@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LearnSphere | Profile</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2 class="logo">LearnSphere</h2>
+<nav>
+<a href="index.html">Courses</a>
+<a href="progress.html">Progress</a>
+<a href="profile.html">Profile</a>
+</nav>
+</header>
+
+<section class="profile-page">
+
+<div class="profile-card">
+<img src="https://i.pravatar.cc/150" class="avatar">
+<h2 id="nameDisplay">Your Name</h2>
+<p id="emailDisplay">your@email.com</p>
+
+<input type="text" id="nameInput" placeholder="Enter Name">
+<input type="email" id="emailInput" placeholder="Enter Email">
+
+<button onclick="saveProfile()">Save Profile</button>
+</div>
+
+</section>
+
+<script>
+window.onload=function(){
+let name=localStorage.getItem("name")||"Your Name"
+let email=localStorage.getItem("email")||"your@email.com"
+document.getElementById("nameDisplay").innerText=name
+document.getElementById("emailDisplay").innerText=email
+}
+
+function saveProfile(){
+let name=document.getElementById("nameInput").value
+let email=document.getElementById("emailInput").value
+localStorage.setItem("name",name)
+localStorage.setItem("email",email)
+document.getElementById("nameDisplay").innerText=name
+document.getElementById("emailDisplay").innerText=email
+alert("Profile Updated")
+}
+</script>
+
+</body>
+</html>

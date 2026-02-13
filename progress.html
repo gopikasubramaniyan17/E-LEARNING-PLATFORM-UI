@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LearnSphere | Progress</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2 class="logo">LearnSphere</h2>
+<nav>
+<a href="index.html">Courses</a>
+<a href="progress.html">Progress</a>
+<a href="profile.html">Profile</a>
+</nav>
+</header>
+
+<section class="progress-page">
+<h1>Your Course Progress</h1>
+
+<div class="progress-item">
+<h3>Web Development</h3>
+<div class="bar"><div id="web"></div></div>
+</div>
+
+<div class="progress-item">
+<h3>Python Programming</h3>
+<div class="bar"><div id="python"></div></div>
+</div>
+
+<div class="progress-item">
+<h3>Artificial Intelligence</h3>
+<div class="bar"><div id="ai"></div></div>
+</div>
+
+</section>
+
+<script>
+function loadProgress(id,name){
+if(localStorage.getItem(name)==="completed"){
+document.getElementById(id).style.width="100%"
+}
+}
+
+loadProgress("web","web")
+loadProgress("python","python")
+loadProgress("ai","ai")
+</script>
+
+</body>
+</html>
